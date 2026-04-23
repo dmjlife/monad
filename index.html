@@ -102,7 +102,7 @@
       </div>
       <div class="flex items-center gap-2 text-xs text-gray-400">
         <span class="live-dot inline-block w-2 h-2 rounded-full bg-green-400"></span>
-        Current price: <span class="text-monad-purple font-semibold text-sm" id="header-price">$0.03</span>
+        Current price: <span class="text-monad-purple font-semibold text-sm" id="header-price">$0.01</span>
       </div>
     </div>
   </header>
@@ -156,13 +156,13 @@
               min="0.001"
               max="100"
               step="0.001"
-              value="0.03"
+              value="0.01"
               class="w-28 bg-monad-darker border border-monad-border rounded-lg px-3 py-1.5 text-right text-monad-purple font-bold text-sm focus:outline-none focus:border-monad-purple transition"
             />
           </div>
         </div>
         <div class="relative">
-          <input id="buy-price-slider" type="range" min="0.001" max="5" step="0.001" value="0.03" />
+          <input id="buy-price-slider" type="range" min="0.001" max="5" step="0.001" value="0.01" />
         </div>
         <div class="flex justify-between text-xs text-gray-500">
           <span>$0.001</span><span>$0.50</span><span>$1</span><span>$2.50</span><span>$5</span>
@@ -173,11 +173,11 @@
       <div class="bg-monad-darker rounded-xl p-4 flex flex-wrap gap-6">
         <div>
           <p class="text-xs text-gray-500 uppercase tracking-widest mb-1">MON Acquired</p>
-          <p id="coins-acquired" class="text-2xl font-black text-monad-purple">333,333</p>
+          <p id="coins-acquired" class="text-2xl font-black text-monad-purple">1,000,000</p>
         </div>
         <div>
           <p class="text-xs text-gray-500 uppercase tracking-widest mb-1">Buy Price</p>
-          <p id="buy-price-display" class="text-2xl font-black text-white">$0.0300</p>
+          <p id="buy-price-display" class="text-2xl font-black text-white">$0.0100</p>
         </div>
         <div>
           <p class="text-xs text-gray-500 uppercase tracking-widest mb-1">Amount Invested</p>
@@ -263,7 +263,7 @@
   <script>
     // ── State ───────────────────────────────────────────────────────────────
     let investAmount  = 10000;
-    let buyPrice      = 0.03;
+    let buyPrice      = 0.01;
     let targetPrice   = 1;
 
     const PRESETS = [0.10, 0.25, 0.50, 1, 2, 5, 10, 20, 50, 100, 500, 1000];
